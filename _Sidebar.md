@@ -1,6 +1,6 @@
 <p>[[Home]]</p>
 <details>
-<summary>Factory</summary>
+<summary>[[Factory]]</summary>
 
 <p>[[Factoryプロジェクトとは？|Factory.About]]</p>
 <p>[[ゲームの大まかなフロー|Factory.GameFlow]]</p>
