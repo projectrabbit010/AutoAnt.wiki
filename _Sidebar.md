@@ -2,15 +2,15 @@
 <details>
 <summary>Factory</summary>
 
-  - [[Factoryプロジェクトとは？|Factory.About]]
-  - [[ゲームの大まかなフロー|Factory.GameFlow]]
+<p>[[Factoryプロジェクトとは？|Factory.About]]</p>
+<p>[[ゲームの大まかなフロー|Factory.GameFlow]]</p>
 
-  <details>
-  <summary>アイテム</summary>
+<details>
+<summary>アイテム</summary>
 
-    - [[資源|Factory.Resource]]
-    - [[素材|Factory.Material]]
-    - [[建設物|Factory.Building]]
+<p>[[資源|Factory.Resource]]</p>
+<p>[[素材|Factory.Material]]</p>
+<p>[[建設物|Factory.Building]]</p>
 
-  </details>
+</details>
 </details>
