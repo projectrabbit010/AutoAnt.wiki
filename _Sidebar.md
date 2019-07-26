@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Factory]]
-    - [[Factory.About]]
+    - [[これはなに？|Factory.About]]
