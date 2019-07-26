@@ -1,4 +1,4 @@
-- [[Home]]
+<p>[[Home]]</p>
 <details>
 <summary>Factory</summary>
 
